@@ -335,6 +335,55 @@ h1 {
   text-shadow: 0 0 24px rgba(0, 229, 255, 0.18);
 }
 
+.hero__title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 12px;
+}
+
+.hero h1 {
+  color: var(--lime);
+  font-size: clamp(1.72rem, 5.6vw, 3.55rem);
+  font-weight: 700;
+  letter-spacing: 0.055em;
+  line-height: 1.02;
+  white-space: nowrap;
+  text-shadow:
+    0 0 1px rgba(200, 255, 61, 0.9),
+    0 0 10px rgba(200, 255, 61, 0.42),
+    0 0 22px rgba(200, 255, 61, 0.22);
+}
+
+.hero__live {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  padding: 5px 9px 5px 8px;
+  border: 1px solid rgba(200, 255, 61, 0.42);
+  background: var(--lime-soft);
+  color: var(--lime);
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
+  line-height: 1;
+  white-space: nowrap;
+  clip-path: var(--chamfer);
+  box-shadow: 0 0 14px rgba(200, 255, 61, 0.12);
+}
+
+.hero__live-dot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--lime);
+  box-shadow: 0 0 10px var(--lime);
+  animation: pulse-dot 1.6s ease-in-out infinite;
+}
+
 h2 {
   font-size: clamp(1.35rem, 3.4vw, 2.2rem);
   font-weight: 700;
@@ -866,6 +915,17 @@ h3 {
   .brand__name {
     font-size: 0.72rem;
     letter-spacing: 0.08em;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.58rem, 7.4vw, 1.92rem);
+    letter-spacing: 0.04em;
+  }
+
+  .hero__live {
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+    padding: 5px 8px 5px 7px;
   }
 }
 
