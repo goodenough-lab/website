@@ -129,7 +129,7 @@ a {
 main,
 .site-footer {
   position: relative;
-  z-index: auto;
+  z-index: 1;
 }
 
 .hud-bar {
@@ -364,6 +364,13 @@ h3 {
   justify-content: flex-start;
 }
 
+.mineshaft__actions .btn {
+  position: relative;
+  z-index: 2;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -432,6 +439,31 @@ h3 {
 
 .section__head {
   margin-bottom: 28px;
+}
+
+.mineshaft__title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 14px;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border: 1px solid rgba(211, 18, 58, 0.55);
+  background: var(--crimson-soft);
+  color: #ffd5dc;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  clip-path: var(--chamfer);
+}
+
+.status-pill--dev {
+  box-shadow: 0 0 16px rgba(211, 18, 58, 0.22);
 }
 
 .hud-brackets {
@@ -505,6 +537,17 @@ h3 {
   gap: 28px;
   margin-top: 28px;
   align-items: start;
+}
+
+.mineshaft__dev-note {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border: 1px solid rgba(211, 18, 58, 0.4);
+  background: var(--crimson-soft);
+  color: #ffd5dc;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
 }
 
 .mineshaft__desc {
@@ -614,6 +657,10 @@ h3 {
   text-decoration: none;
   border: 1px solid rgba(200, 255, 61, 0.28);
   background: rgba(5, 8, 6, 0.7);
+  position: relative;
+  z-index: 2;
+  pointer-events: auto;
+  cursor: pointer;
   transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
 }
 
@@ -633,8 +680,16 @@ h3 {
 
 .channel-card strong {
   font-family: var(--font-display);
-  font-size: 1.2rem;
+  font-size: 1.05rem;
   letter-spacing: 0.04em;
+  overflow-wrap: anywhere;
+}
+
+.channel-card__handle {
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  letter-spacing: 0.08em;
+  color: var(--silver);
 }
 
 .lab-grid {
@@ -714,6 +769,9 @@ h3 {
   text-decoration: none;
   font-family: var(--font-mono);
   font-size: 0.78rem;
+  position: relative;
+  z-index: 2;
+  pointer-events: auto;
 }
 
 .site-footer__links a:hover,
