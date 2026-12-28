@@ -364,6 +364,13 @@ h3 {
   justify-content: flex-start;
 }
 
+.mineshaft__actions .btn {
+  position: relative;
+  z-index: 2;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
